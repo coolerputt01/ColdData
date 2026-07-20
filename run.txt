@@ -1,0 +1,1 @@
+g++ app.cpp -IC:/sqlite -LC:/sqlite -lsqlite3 -IC:/slintcpp/include/slint -LC:/slintcpp/lib -lslint_cpp -o builds/main.exe -static-libstdc++ -std=c++20

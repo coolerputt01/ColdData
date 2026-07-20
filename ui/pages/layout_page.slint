@@ -1,0 +1,56 @@
+import { StartPage } from "./start_page.slint";
+import { ExportPage } from "./export_page.slint";
+import { NewPage } from "./new_page.slint";
+import { ViewPage } from "./view_page.slint";
+
+export component AppWindow inherits Window {
+    width: 720px;
+    height: 600px;
+    in-out property <string> app_state:"start";
+
+    StartPage {
+        visible: app_state == "start";
+    }
+
+    NewPage {
+        visible: app_state == "new";
+    }
+
+    ViewPage {
+        visible: app_state == "view";
+    }
+
+    ExportPage {
+        visible: app_state == "export";
+    }
+
+    timer:= Timer {
+        interval: 3s;
+        running: false;
+        triggered => {
+            next_state();
+        }
+    }
+
+
+    function set_app_state(new_state: string) {
+        if(new_state.is-empty){ return;}
+        if(new_state == "start") {app_state = new_state;}
+        else if (new_state == "new") {app_state = new_state;}
+        else if (new_state == "view") {app_state = new_state;}
+        else if (new_state == "export") {app_state = new_state;}
+    }
+
+    function next_state(){
+        if app_state == "start" {
+            app_state = "view";
+            timer.stop();
+        }
+
+    }
+
+    init => {
+        app_state = "start";
+        timer.start();
+    }
+}
