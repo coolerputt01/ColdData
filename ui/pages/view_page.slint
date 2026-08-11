@@ -1,5 +1,136 @@
+import { HorizontalBox, VerticalBox } from "std-widgets.slint";
 export component ViewPage {
-    Text {
-        text: "View Page";
+    header := HorizontalBox {
+        height: 100%;
+        head_text:=Text {
+            y: 2px;
+            text: "Cold DMs";
+            font-weight: 700;
+            font-size: 24px;
+
+            head_text_desc:=Text {
+                text: "Your #1 platform for single tenancy - outreach management.";
+                preferred-width: 180px;
+                width: 50%;
+                vertical-alignment: top;
+                horizontal-alignment: left;
+                wrap: word-wrap;
+                y: head_text.y + 25px;
+                x: 0px;
+                color: grey;
+            }
+        }
+        
+    }
+
+    HorizontalBox {
+        padding-top: 120px;
+        Text {
+            text: "Company List";
+        }
+
+        table := HorizontalLayout {
+            padding-top: 30px; 
+            column1:= VerticalBox {
+                Text {
+                    text: "Company Name";
+                }
+                row1:= HorizontalBox {
+                    Text {
+                        text: "Example.co";
+                    }
+                }
+                row2:= HorizontalBox {
+                    Text {
+                        text: "Example.co";
+                    }
+                }
+                row3:= HorizontalBox {
+                    Text {
+                        text: "Example.co";
+                    }
+                }
+                row4:= HorizontalBox {
+                    Text {
+                        text: "Example.co";
+                    }
+                }
+            }
+            column2:= VerticalBox {
+                Text {
+                    text: "Company Description";
+                }
+                row5:= HorizontalBox {
+                    Text {
+                        text: "Example.co";
+                    }
+                }
+                row6:= HorizontalBox {
+                    Text {
+                        text: "Example.co";
+                    }
+                }
+                row7:= HorizontalBox {
+                    Text {
+                        text: "Example.co";
+                    }
+                }
+                row8:= HorizontalBox {
+                    Text {
+                        text: "Example.co";
+                    }
+                }
+            }
+            column3:= VerticalBox {
+                Text {
+                    text: "Phone Number";
+                }
+                row9:= HorizontalBox {
+                    Text {
+                        text: "09065979408";
+                    }
+                }
+                row10:= HorizontalBox {
+                    Text {
+                        text: "09065979408";
+                    }
+                }
+                row11:= HorizontalBox {
+                    Text {
+                        text: "09065979408";
+                    }
+                }
+                row12:= HorizontalBox {
+                    Text {
+                        text: "09065979408";
+                    }
+                }
+            }
+            column4:= VerticalBox {
+                Text {
+                    text: "E-mail";
+                }
+                row13:= HorizontalBox {
+                    Text {
+                        text: "example@gmail.com";
+                    }
+                }
+                row14:= HorizontalBox {
+                    Text {
+                        text: "example@gmail.com";
+                    }
+                }
+                row15:= HorizontalBox {
+                    Text {
+                        text: "example@gmail.com";
+                    }
+                }
+                row16:= HorizontalBox {
+                    Text {
+                        text: "example@gmail.com";
+                    }
+                }
+            }
+        }
     }
 }
